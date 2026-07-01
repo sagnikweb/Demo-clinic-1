@@ -1,0 +1,6 @@
+{
+  "name": "Ora Care Dental Clinic",
+  "description": "A professional website for Ora Care Dental Clinic in Darjeeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

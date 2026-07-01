@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-mint: #e0f2f1;
+  --color-brand-teal: #26a69a; 
+  --color-brand-teal-dark: #00867d; 
+  --color-brand-navy: #1a237e; 
+  --color-brand-navy-light: #534bae; 
+}
+
+html {
+  scroll-behavior: smooth;
+}
